@@ -466,7 +466,7 @@ agent-run pipelines:</p>
 <span id="cb6-10"><a href="#cb6-10" tabindex="-1"></a>  <span class="fu">all</span>(join_report<span class="sc">$</span>unexpected_unmatched_rows <span class="sc">==</span> 0L)</span>
 <span id="cb6-11"><a href="#cb6-11" tabindex="-1"></a>)</span>
 <span id="cb6-12"><a href="#cb6-12" tabindex="-1"></a><span class="fu">saveRDS</span>(join_report, <span class="st">&quot;data/derived/gerda_join_diagnostics.rds&quot;</span>)</span></code></pre></div>
-<p>For INKAR covariates, election years outside 1995–2022 are retained
+<p>For INKAR covariates, election years outside 1995–2023 are retained
 with missing joined values and reported as
 <code>outside_coverage_rows</code>; they are not treated as unexpected
 matches. <code>unmatched = &quot;error&quot;</code> still stops on valid-year keys

@@ -373,42 +373,42 @@ machine-readable join diagnostics, see
 <p>To see a list of all available GERDA electoral result datasets, you
 can use the <code>gerda_data_list()</code> function:</p>
 <div class="sourceCode" id="cb2"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" tabindex="-1"></a><span class="fu">gerda_data_list</span>()</span>
-<span id="cb2-2"><a href="#cb2-2" tabindex="-1"></a><span class="co">#&gt; municipal_unharm                 Local elections at the municipal level (1984-2026, unharmonized; includes council seat counts (seats_*) where the state source reports them).</span></span>
-<span id="cb2-3"><a href="#cb2-3" tabindex="-1"></a><span class="co">#&gt; municipal_harm                   Local elections at the municipal level (1990-2026, harmonized).</span></span>
-<span id="cb2-4"><a href="#cb2-4" tabindex="-1"></a><span class="co">#&gt; municipal_harm_25                Local elections at the municipal level (1990-2026, harmonized to 2025 boundaries).</span></span>
-<span id="cb2-5"><a href="#cb2-5" tabindex="-1"></a><span class="co">#&gt; state_unharm                     State elections at the municipal level (2006-2019, unharmonized).</span></span>
-<span id="cb2-6"><a href="#cb2-6" tabindex="-1"></a><span class="co">#&gt; state_harm                       State elections at the municipal level (2006-2019, harmonized).</span></span>
-<span id="cb2-7"><a href="#cb2-7" tabindex="-1"></a><span class="co">#&gt; state_harm_21                    State elections at the municipal level, harmonized to 2021 boundaries.</span></span>
-<span id="cb2-8"><a href="#cb2-8" tabindex="-1"></a><span class="co">#&gt; state_harm_23                    State elections at the municipal level, harmonized to 2023 boundaries.</span></span>
-<span id="cb2-9"><a href="#cb2-9" tabindex="-1"></a><span class="co">#&gt; state_harm_25                    State elections at the municipal level, harmonized to 2025 boundaries.</span></span>
-<span id="cb2-10"><a href="#cb2-10" tabindex="-1"></a><span class="co">#&gt; ltw_wkr_unharm                   State (Landtag) elections at the Wahlkreis (constituency) level (1990-2026, unharmonized).</span></span>
-<span id="cb2-11"><a href="#cb2-11" tabindex="-1"></a><span class="co">#&gt; ltw_wkr_unharm_long              State (Landtag) elections at the Wahlkreis level (1990-2026), long format with vote counts.</span></span>
+<span id="cb2-2"><a href="#cb2-2" tabindex="-1"></a><span class="co">#&gt; municipal_unharm                 Local elections at the municipal level (1969-2026, unharmonized; includes council seat counts (seats_*) where the state source reports them).</span></span>
+<span id="cb2-3"><a href="#cb2-3" tabindex="-1"></a><span class="co">#&gt; municipal_harm                   Local elections at the municipal level (1990-2026, harmonized to 2021 boundaries).</span></span>
+<span id="cb2-4"><a href="#cb2-4" tabindex="-1"></a><span class="co">#&gt; municipal_harm_25                Local elections at the municipal level (1969-2026, harmonized to 2025 boundaries).</span></span>
+<span id="cb2-5"><a href="#cb2-5" tabindex="-1"></a><span class="co">#&gt; state_unharm                     State elections at the municipal level (1946-2026, unharmonized).</span></span>
+<span id="cb2-6"><a href="#cb2-6" tabindex="-1"></a><span class="co">#&gt; state_harm                       State elections at the municipal level (1946-2025, harmonized; legacy file kept for backward compatibility, use state_harm_21 or state_harm_25 instead).</span></span>
+<span id="cb2-7"><a href="#cb2-7" tabindex="-1"></a><span class="co">#&gt; state_harm_21                    State elections at the municipal level (1990-2026, harmonized to 2021 boundaries).</span></span>
+<span id="cb2-8"><a href="#cb2-8" tabindex="-1"></a><span class="co">#&gt; state_harm_23                    State elections at the municipal level (1990-2026, harmonized to 2023 boundaries).</span></span>
+<span id="cb2-9"><a href="#cb2-9" tabindex="-1"></a><span class="co">#&gt; state_harm_25                    State elections at the municipal level (1990-2026, harmonized to 2025 boundaries).</span></span>
+<span id="cb2-10"><a href="#cb2-10" tabindex="-1"></a><span class="co">#&gt; ltw_wkr_unharm                   State (Landtag) elections at the Wahlkreis (constituency) level (1980-2026, unharmonized).</span></span>
+<span id="cb2-11"><a href="#cb2-11" tabindex="-1"></a><span class="co">#&gt; ltw_wkr_unharm_long              State (Landtag) elections at the Wahlkreis level (1980-2026), long format with vote counts.</span></span>
 <span id="cb2-12"><a href="#cb2-12" tabindex="-1"></a><span class="co">#&gt; federal_muni_raw                 Federal elections at the municipal level (1980-2025, raw data).</span></span>
 <span id="cb2-13"><a href="#cb2-13" tabindex="-1"></a><span class="co">#&gt; federal_muni_unharm              Federal elections at the municipal level (1980-2025, unharmonized).</span></span>
 <span id="cb2-14"><a href="#cb2-14" tabindex="-1"></a><span class="co">#&gt; federal_muni_harm_21             Federal elections at the municipal level (1990-2025, harmonized to 2021 boundaries).</span></span>
 <span id="cb2-15"><a href="#cb2-15" tabindex="-1"></a><span class="co">#&gt; federal_muni_harm_25             Federal elections at the municipal level (1990-2025, harmonized to 2025 boundaries).</span></span>
-<span id="cb2-16"><a href="#cb2-16" tabindex="-1"></a><span class="co">#&gt; federal_cty_unharm               Federal elections at the county level (1953-2021, unharmonized).</span></span>
-<span id="cb2-17"><a href="#cb2-17" tabindex="-1"></a><span class="co">#&gt; federal_cty_harm                 Federal elections at the county level (1990-2021, harmonized).</span></span>
+<span id="cb2-16"><a href="#cb2-16" tabindex="-1"></a><span class="co">#&gt; federal_cty_unharm               Federal elections at the county level (1953-2025, unharmonized).</span></span>
+<span id="cb2-17"><a href="#cb2-17" tabindex="-1"></a><span class="co">#&gt; federal_cty_harm                 Federal elections at the county level (1990-2025, harmonized to 2021 boundaries).</span></span>
 <span id="cb2-18"><a href="#cb2-18" tabindex="-1"></a><span class="co">#&gt; federal_wkr_unharm               Federal elections at the Wahlkreis (constituency) level (2002-2025, unharmonized).</span></span>
 <span id="cb2-19"><a href="#cb2-19" tabindex="-1"></a><span class="co">#&gt; federal_wkr_unharm_long          Federal elections at the Wahlkreis level (2002-2025), long format with vote counts.</span></span>
 <span id="cb2-20"><a href="#cb2-20" tabindex="-1"></a><span class="co">#&gt; federal_wkr_2021_on_2025         Federal 2021 result recomputed onto the 2025 Wahlkreis boundaries (official recomputation).</span></span>
-<span id="cb2-21"><a href="#cb2-21" tabindex="-1"></a><span class="co">#&gt; county_elec_unharm               County (Kreistag) elections at the municipal level, unharmonized.</span></span>
-<span id="cb2-22"><a href="#cb2-22" tabindex="-1"></a><span class="co">#&gt; county_elec_harm_21_cty          County (Kreistag) elections aggregated to county level, harmonized to 2021 boundaries.</span></span>
-<span id="cb2-23"><a href="#cb2-23" tabindex="-1"></a><span class="co">#&gt; county_elec_harm_21_muni         County (Kreistag) elections at the municipal level, harmonized to 2021 boundaries.</span></span>
-<span id="cb2-24"><a href="#cb2-24" tabindex="-1"></a><span class="co">#&gt; county_council_seats             County council (Kreistag) seat composition, yearly panel on fixed current county boundaries (2008-2025).</span></span>
-<span id="cb2-25"><a href="#cb2-25" tabindex="-1"></a><span class="co">#&gt; european_muni_unharm             European Parliament elections at the municipal level, unharmonized.</span></span>
-<span id="cb2-26"><a href="#cb2-26" tabindex="-1"></a><span class="co">#&gt; european_muni_harm               European Parliament elections at the municipal level, harmonized.</span></span>
-<span id="cb2-27"><a href="#cb2-27" tabindex="-1"></a><span class="co">#&gt; mayoral_unharm                   Mayoral election results at the municipal level, unharmonized.</span></span>
-<span id="cb2-28"><a href="#cb2-28" tabindex="-1"></a><span class="co">#&gt; mayoral_harm                     Mayoral election results at the municipal level, harmonized.</span></span>
-<span id="cb2-29"><a href="#cb2-29" tabindex="-1"></a><span class="co">#&gt; mayoral_candidates               Mayoral candidates (person-level).</span></span>
-<span id="cb2-30"><a href="#cb2-30" tabindex="-1"></a><span class="co">#&gt; mayor_panel                      Mayor panel (person-level, one row per mayor-term).</span></span>
-<span id="cb2-31"><a href="#cb2-31" tabindex="-1"></a><span class="co">#&gt; mayor_panel_harm                 Mayor panel (person-level, harmonized to current boundaries).</span></span>
-<span id="cb2-32"><a href="#cb2-32" tabindex="-1"></a><span class="co">#&gt; mayor_panel_annual               Mayor panel at annual frequency (one row per municipality-year).</span></span>
-<span id="cb2-33"><a href="#cb2-33" tabindex="-1"></a><span class="co">#&gt; mayor_panel_annual_harm          Mayor panel at annual frequency, harmonized to current boundaries.</span></span>
+<span id="cb2-21"><a href="#cb2-21" tabindex="-1"></a><span class="co">#&gt; county_elec_unharm               County (Kreistag) elections at the municipal level (1948-2026, unharmonized).</span></span>
+<span id="cb2-22"><a href="#cb2-22" tabindex="-1"></a><span class="co">#&gt; county_elec_harm_21_cty          County (Kreistag) elections aggregated to county level (1990-2026, harmonized to 2021 boundaries).</span></span>
+<span id="cb2-23"><a href="#cb2-23" tabindex="-1"></a><span class="co">#&gt; county_elec_harm_21_muni         County (Kreistag) elections at the municipal level (1991-2026, harmonized to 2021 boundaries).</span></span>
+<span id="cb2-24"><a href="#cb2-24" tabindex="-1"></a><span class="co">#&gt; county_council_seats             County council (Kreistag) seat composition, yearly panel on 2021 county boundaries (2008-2025).</span></span>
+<span id="cb2-25"><a href="#cb2-25" tabindex="-1"></a><span class="co">#&gt; european_muni_unharm             European Parliament elections at the municipal level (2009-2024, unharmonized).</span></span>
+<span id="cb2-26"><a href="#cb2-26" tabindex="-1"></a><span class="co">#&gt; european_muni_harm               European Parliament elections at the municipal level (2009-2024, harmonized to 2021 boundaries).</span></span>
+<span id="cb2-27"><a href="#cb2-27" tabindex="-1"></a><span class="co">#&gt; mayoral_unharm                   Mayoral election results at the municipal level (1945-2026, unharmonized).</span></span>
+<span id="cb2-28"><a href="#cb2-28" tabindex="-1"></a><span class="co">#&gt; mayoral_harm                     Mayoral election results at the municipal level (1945-2026, harmonized to 2021 boundaries).</span></span>
+<span id="cb2-29"><a href="#cb2-29" tabindex="-1"></a><span class="co">#&gt; mayoral_candidates               Mayoral candidates (person-level, 1945-2026).</span></span>
+<span id="cb2-30"><a href="#cb2-30" tabindex="-1"></a><span class="co">#&gt; mayor_panel                      Mayor panel (person-level, one row per mayor-term, 1945-2026).</span></span>
+<span id="cb2-31"><a href="#cb2-31" tabindex="-1"></a><span class="co">#&gt; mayor_panel_harm                 Mayor panel (person-level, 1945-2026, harmonized to 2021 boundaries).</span></span>
+<span id="cb2-32"><a href="#cb2-32" tabindex="-1"></a><span class="co">#&gt; mayor_panel_annual               Mayor panel at annual frequency (one row per municipality-year, 1945-2026).</span></span>
+<span id="cb2-33"><a href="#cb2-33" tabindex="-1"></a><span class="co">#&gt; mayor_panel_annual_harm          Mayor panel at annual frequency (1945-2026, harmonized to 2021 boundaries).</span></span>
 <span id="cb2-34"><a href="#cb2-34" tabindex="-1"></a><span class="co">#&gt; landrat_unharm                   Landrat (county executive) elections at the county level (1945-2026, unharmonized).</span></span>
-<span id="cb2-35"><a href="#cb2-35" tabindex="-1"></a><span class="co">#&gt; landrat_candidates               Landrat candidates (person-level, includes Stichwahl and candidate attributes).</span></span>
-<span id="cb2-36"><a href="#cb2-36" tabindex="-1"></a><span class="co">#&gt; ags_crosswalks                   Crosswalks for municipalities (1990-2025).</span></span>
-<span id="cb2-37"><a href="#cb2-37" tabindex="-1"></a><span class="co">#&gt; cty_crosswalks                   Crosswalks for counties (1990-2025).</span></span>
+<span id="cb2-35"><a href="#cb2-35" tabindex="-1"></a><span class="co">#&gt; landrat_candidates               Landrat candidates (person-level, 1945-2026, includes Stichwahl and candidate attributes).</span></span>
+<span id="cb2-36"><a href="#cb2-36" tabindex="-1"></a><span class="co">#&gt; ags_crosswalks                   Crosswalks for municipalities, 1990-2020 boundaries to 2021 boundaries.</span></span>
+<span id="cb2-37"><a href="#cb2-37" tabindex="-1"></a><span class="co">#&gt; cty_crosswalks                   Crosswalks for counties, 1990-2020 boundaries to 2021 boundaries.</span></span>
 <span id="cb2-38"><a href="#cb2-38" tabindex="-1"></a><span class="co">#&gt; wkr_2021_to_2025_crosswalk       Bundestag Wahlkreis crosswalk: 2021 to 2025 (unchanged / redrawn / new).</span></span>
 <span id="cb2-39"><a href="#cb2-39" tabindex="-1"></a><span class="co">#&gt; ags_1990_to_2023_crosswalk       Municipality crosswalk: 1990 boundaries to 2023 boundaries.</span></span>
 <span id="cb2-40"><a href="#cb2-40" tabindex="-1"></a><span class="co">#&gt; ags_1990_to_2025_crosswalk       Municipality crosswalk: 1990 boundaries to 2025 boundaries.</span></span>
@@ -417,9 +417,9 @@ can use the <code>gerda_data_list()</code> function:</p>
 <span id="cb2-43"><a href="#cb2-43" tabindex="-1"></a><span class="co">#&gt; crosswalk_ags_2023_to_2025       Municipality crosswalk: AGS 2023 to AGS 2025 (targeted; RDS only).</span></span>
 <span id="cb2-44"><a href="#cb2-44" tabindex="-1"></a><span class="co">#&gt; crosswalk_ags_2023_24_to_2025    Municipality crosswalk: AGS 2023 and 2024 to AGS 2025 (targeted; RDS only).</span></span>
 <span id="cb2-45"><a href="#cb2-45" tabindex="-1"></a><span class="co">#&gt; crosswalk_ags_2024_to_2025       Municipality crosswalk: AGS 2024 to AGS 2025 (targeted; RDS only).</span></span>
-<span id="cb2-46"><a href="#cb2-46" tabindex="-1"></a><span class="co">#&gt; ags_area_pop_emp                 Crosswalk covariates (area, population, employment) for municipalities (1990-2025).</span></span>
-<span id="cb2-47"><a href="#cb2-47" tabindex="-1"></a><span class="co">#&gt; ags_area_pop_emp_2023            Crosswalk covariates (area, population, employment) for municipalities, harmonized to 2023 boundaries.</span></span>
-<span id="cb2-48"><a href="#cb2-48" tabindex="-1"></a><span class="co">#&gt; cty_area_pop_emp                 Crosswalk covariates (area, population, employment) for counties (1990-2025).</span></span></code></pre></div>
+<span id="cb2-46"><a href="#cb2-46" tabindex="-1"></a><span class="co">#&gt; ags_area_pop_emp                 Crosswalk covariates (area, population, employment) for municipalities (1990-2024, 2021 boundaries).</span></span>
+<span id="cb2-47"><a href="#cb2-47" tabindex="-1"></a><span class="co">#&gt; ags_area_pop_emp_2023            Crosswalk covariates (area, population, employment) for municipalities (1990-2023, harmonized to 2023 boundaries).</span></span>
+<span id="cb2-48"><a href="#cb2-48" tabindex="-1"></a><span class="co">#&gt; cty_area_pop_emp                 Crosswalk covariates (area, population, employment) for counties (1990-2024, 2021 boundaries).</span></span></code></pre></div>
 <p>This function displays a formatted table with the names and
 descriptions of all available datasets. Use
 <code>gerda_data_list(print_table = FALSE)</code> to obtain the
@@ -505,42 +505,42 @@ package:</p>
 <li>List available datasets:</li>
 </ol>
 <div class="sourceCode" id="cb5"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" tabindex="-1"></a><span class="fu">gerda_data_list</span>()</span>
-<span id="cb5-2"><a href="#cb5-2" tabindex="-1"></a><span class="co">#&gt; municipal_unharm                 Local elections at the municipal level (1984-2026, unharmonized; includes council seat counts (seats_*) where the state source reports them).</span></span>
-<span id="cb5-3"><a href="#cb5-3" tabindex="-1"></a><span class="co">#&gt; municipal_harm                   Local elections at the municipal level (1990-2026, harmonized).</span></span>
-<span id="cb5-4"><a href="#cb5-4" tabindex="-1"></a><span class="co">#&gt; municipal_harm_25                Local elections at the municipal level (1990-2026, harmonized to 2025 boundaries).</span></span>
-<span id="cb5-5"><a href="#cb5-5" tabindex="-1"></a><span class="co">#&gt; state_unharm                     State elections at the municipal level (2006-2019, unharmonized).</span></span>
-<span id="cb5-6"><a href="#cb5-6" tabindex="-1"></a><span class="co">#&gt; state_harm                       State elections at the municipal level (2006-2019, harmonized).</span></span>
-<span id="cb5-7"><a href="#cb5-7" tabindex="-1"></a><span class="co">#&gt; state_harm_21                    State elections at the municipal level, harmonized to 2021 boundaries.</span></span>
-<span id="cb5-8"><a href="#cb5-8" tabindex="-1"></a><span class="co">#&gt; state_harm_23                    State elections at the municipal level, harmonized to 2023 boundaries.</span></span>
-<span id="cb5-9"><a href="#cb5-9" tabindex="-1"></a><span class="co">#&gt; state_harm_25                    State elections at the municipal level, harmonized to 2025 boundaries.</span></span>
-<span id="cb5-10"><a href="#cb5-10" tabindex="-1"></a><span class="co">#&gt; ltw_wkr_unharm                   State (Landtag) elections at the Wahlkreis (constituency) level (1990-2026, unharmonized).</span></span>
-<span id="cb5-11"><a href="#cb5-11" tabindex="-1"></a><span class="co">#&gt; ltw_wkr_unharm_long              State (Landtag) elections at the Wahlkreis level (1990-2026), long format with vote counts.</span></span>
+<span id="cb5-2"><a href="#cb5-2" tabindex="-1"></a><span class="co">#&gt; municipal_unharm                 Local elections at the municipal level (1969-2026, unharmonized; includes council seat counts (seats_*) where the state source reports them).</span></span>
+<span id="cb5-3"><a href="#cb5-3" tabindex="-1"></a><span class="co">#&gt; municipal_harm                   Local elections at the municipal level (1990-2026, harmonized to 2021 boundaries).</span></span>
+<span id="cb5-4"><a href="#cb5-4" tabindex="-1"></a><span class="co">#&gt; municipal_harm_25                Local elections at the municipal level (1969-2026, harmonized to 2025 boundaries).</span></span>
+<span id="cb5-5"><a href="#cb5-5" tabindex="-1"></a><span class="co">#&gt; state_unharm                     State elections at the municipal level (1946-2026, unharmonized).</span></span>
+<span id="cb5-6"><a href="#cb5-6" tabindex="-1"></a><span class="co">#&gt; state_harm                       State elections at the municipal level (1946-2025, harmonized; legacy file kept for backward compatibility, use state_harm_21 or state_harm_25 instead).</span></span>
+<span id="cb5-7"><a href="#cb5-7" tabindex="-1"></a><span class="co">#&gt; state_harm_21                    State elections at the municipal level (1990-2026, harmonized to 2021 boundaries).</span></span>
+<span id="cb5-8"><a href="#cb5-8" tabindex="-1"></a><span class="co">#&gt; state_harm_23                    State elections at the municipal level (1990-2026, harmonized to 2023 boundaries).</span></span>
+<span id="cb5-9"><a href="#cb5-9" tabindex="-1"></a><span class="co">#&gt; state_harm_25                    State elections at the municipal level (1990-2026, harmonized to 2025 boundaries).</span></span>
+<span id="cb5-10"><a href="#cb5-10" tabindex="-1"></a><span class="co">#&gt; ltw_wkr_unharm                   State (Landtag) elections at the Wahlkreis (constituency) level (1980-2026, unharmonized).</span></span>
+<span id="cb5-11"><a href="#cb5-11" tabindex="-1"></a><span class="co">#&gt; ltw_wkr_unharm_long              State (Landtag) elections at the Wahlkreis level (1980-2026), long format with vote counts.</span></span>
 <span id="cb5-12"><a href="#cb5-12" tabindex="-1"></a><span class="co">#&gt; federal_muni_raw                 Federal elections at the municipal level (1980-2025, raw data).</span></span>
 <span id="cb5-13"><a href="#cb5-13" tabindex="-1"></a><span class="co">#&gt; federal_muni_unharm              Federal elections at the municipal level (1980-2025, unharmonized).</span></span>
 <span id="cb5-14"><a href="#cb5-14" tabindex="-1"></a><span class="co">#&gt; federal_muni_harm_21             Federal elections at the municipal level (1990-2025, harmonized to 2021 boundaries).</span></span>
 <span id="cb5-15"><a href="#cb5-15" tabindex="-1"></a><span class="co">#&gt; federal_muni_harm_25             Federal elections at the municipal level (1990-2025, harmonized to 2025 boundaries).</span></span>
-<span id="cb5-16"><a href="#cb5-16" tabindex="-1"></a><span class="co">#&gt; federal_cty_unharm               Federal elections at the county level (1953-2021, unharmonized).</span></span>
-<span id="cb5-17"><a href="#cb5-17" tabindex="-1"></a><span class="co">#&gt; federal_cty_harm                 Federal elections at the county level (1990-2021, harmonized).</span></span>
+<span id="cb5-16"><a href="#cb5-16" tabindex="-1"></a><span class="co">#&gt; federal_cty_unharm               Federal elections at the county level (1953-2025, unharmonized).</span></span>
+<span id="cb5-17"><a href="#cb5-17" tabindex="-1"></a><span class="co">#&gt; federal_cty_harm                 Federal elections at the county level (1990-2025, harmonized to 2021 boundaries).</span></span>
 <span id="cb5-18"><a href="#cb5-18" tabindex="-1"></a><span class="co">#&gt; federal_wkr_unharm               Federal elections at the Wahlkreis (constituency) level (2002-2025, unharmonized).</span></span>
 <span id="cb5-19"><a href="#cb5-19" tabindex="-1"></a><span class="co">#&gt; federal_wkr_unharm_long          Federal elections at the Wahlkreis level (2002-2025), long format with vote counts.</span></span>
 <span id="cb5-20"><a href="#cb5-20" tabindex="-1"></a><span class="co">#&gt; federal_wkr_2021_on_2025         Federal 2021 result recomputed onto the 2025 Wahlkreis boundaries (official recomputation).</span></span>
-<span id="cb5-21"><a href="#cb5-21" tabindex="-1"></a><span class="co">#&gt; county_elec_unharm               County (Kreistag) elections at the municipal level, unharmonized.</span></span>
-<span id="cb5-22"><a href="#cb5-22" tabindex="-1"></a><span class="co">#&gt; county_elec_harm_21_cty          County (Kreistag) elections aggregated to county level, harmonized to 2021 boundaries.</span></span>
-<span id="cb5-23"><a href="#cb5-23" tabindex="-1"></a><span class="co">#&gt; county_elec_harm_21_muni         County (Kreistag) elections at the municipal level, harmonized to 2021 boundaries.</span></span>
-<span id="cb5-24"><a href="#cb5-24" tabindex="-1"></a><span class="co">#&gt; county_council_seats             County council (Kreistag) seat composition, yearly panel on fixed current county boundaries (2008-2025).</span></span>
-<span id="cb5-25"><a href="#cb5-25" tabindex="-1"></a><span class="co">#&gt; european_muni_unharm             European Parliament elections at the municipal level, unharmonized.</span></span>
-<span id="cb5-26"><a href="#cb5-26" tabindex="-1"></a><span class="co">#&gt; european_muni_harm               European Parliament elections at the municipal level, harmonized.</span></span>
-<span id="cb5-27"><a href="#cb5-27" tabindex="-1"></a><span class="co">#&gt; mayoral_unharm                   Mayoral election results at the municipal level, unharmonized.</span></span>
-<span id="cb5-28"><a href="#cb5-28" tabindex="-1"></a><span class="co">#&gt; mayoral_harm                     Mayoral election results at the municipal level, harmonized.</span></span>
-<span id="cb5-29"><a href="#cb5-29" tabindex="-1"></a><span class="co">#&gt; mayoral_candidates               Mayoral candidates (person-level).</span></span>
-<span id="cb5-30"><a href="#cb5-30" tabindex="-1"></a><span class="co">#&gt; mayor_panel                      Mayor panel (person-level, one row per mayor-term).</span></span>
-<span id="cb5-31"><a href="#cb5-31" tabindex="-1"></a><span class="co">#&gt; mayor_panel_harm                 Mayor panel (person-level, harmonized to current boundaries).</span></span>
-<span id="cb5-32"><a href="#cb5-32" tabindex="-1"></a><span class="co">#&gt; mayor_panel_annual               Mayor panel at annual frequency (one row per municipality-year).</span></span>
-<span id="cb5-33"><a href="#cb5-33" tabindex="-1"></a><span class="co">#&gt; mayor_panel_annual_harm          Mayor panel at annual frequency, harmonized to current boundaries.</span></span>
+<span id="cb5-21"><a href="#cb5-21" tabindex="-1"></a><span class="co">#&gt; county_elec_unharm               County (Kreistag) elections at the municipal level (1948-2026, unharmonized).</span></span>
+<span id="cb5-22"><a href="#cb5-22" tabindex="-1"></a><span class="co">#&gt; county_elec_harm_21_cty          County (Kreistag) elections aggregated to county level (1990-2026, harmonized to 2021 boundaries).</span></span>
+<span id="cb5-23"><a href="#cb5-23" tabindex="-1"></a><span class="co">#&gt; county_elec_harm_21_muni         County (Kreistag) elections at the municipal level (1991-2026, harmonized to 2021 boundaries).</span></span>
+<span id="cb5-24"><a href="#cb5-24" tabindex="-1"></a><span class="co">#&gt; county_council_seats             County council (Kreistag) seat composition, yearly panel on 2021 county boundaries (2008-2025).</span></span>
+<span id="cb5-25"><a href="#cb5-25" tabindex="-1"></a><span class="co">#&gt; european_muni_unharm             European Parliament elections at the municipal level (2009-2024, unharmonized).</span></span>
+<span id="cb5-26"><a href="#cb5-26" tabindex="-1"></a><span class="co">#&gt; european_muni_harm               European Parliament elections at the municipal level (2009-2024, harmonized to 2021 boundaries).</span></span>
+<span id="cb5-27"><a href="#cb5-27" tabindex="-1"></a><span class="co">#&gt; mayoral_unharm                   Mayoral election results at the municipal level (1945-2026, unharmonized).</span></span>
+<span id="cb5-28"><a href="#cb5-28" tabindex="-1"></a><span class="co">#&gt; mayoral_harm                     Mayoral election results at the municipal level (1945-2026, harmonized to 2021 boundaries).</span></span>
+<span id="cb5-29"><a href="#cb5-29" tabindex="-1"></a><span class="co">#&gt; mayoral_candidates               Mayoral candidates (person-level, 1945-2026).</span></span>
+<span id="cb5-30"><a href="#cb5-30" tabindex="-1"></a><span class="co">#&gt; mayor_panel                      Mayor panel (person-level, one row per mayor-term, 1945-2026).</span></span>
+<span id="cb5-31"><a href="#cb5-31" tabindex="-1"></a><span class="co">#&gt; mayor_panel_harm                 Mayor panel (person-level, 1945-2026, harmonized to 2021 boundaries).</span></span>
+<span id="cb5-32"><a href="#cb5-32" tabindex="-1"></a><span class="co">#&gt; mayor_panel_annual               Mayor panel at annual frequency (one row per municipality-year, 1945-2026).</span></span>
+<span id="cb5-33"><a href="#cb5-33" tabindex="-1"></a><span class="co">#&gt; mayor_panel_annual_harm          Mayor panel at annual frequency (1945-2026, harmonized to 2021 boundaries).</span></span>
 <span id="cb5-34"><a href="#cb5-34" tabindex="-1"></a><span class="co">#&gt; landrat_unharm                   Landrat (county executive) elections at the county level (1945-2026, unharmonized).</span></span>
-<span id="cb5-35"><a href="#cb5-35" tabindex="-1"></a><span class="co">#&gt; landrat_candidates               Landrat candidates (person-level, includes Stichwahl and candidate attributes).</span></span>
-<span id="cb5-36"><a href="#cb5-36" tabindex="-1"></a><span class="co">#&gt; ags_crosswalks                   Crosswalks for municipalities (1990-2025).</span></span>
-<span id="cb5-37"><a href="#cb5-37" tabindex="-1"></a><span class="co">#&gt; cty_crosswalks                   Crosswalks for counties (1990-2025).</span></span>
+<span id="cb5-35"><a href="#cb5-35" tabindex="-1"></a><span class="co">#&gt; landrat_candidates               Landrat candidates (person-level, 1945-2026, includes Stichwahl and candidate attributes).</span></span>
+<span id="cb5-36"><a href="#cb5-36" tabindex="-1"></a><span class="co">#&gt; ags_crosswalks                   Crosswalks for municipalities, 1990-2020 boundaries to 2021 boundaries.</span></span>
+<span id="cb5-37"><a href="#cb5-37" tabindex="-1"></a><span class="co">#&gt; cty_crosswalks                   Crosswalks for counties, 1990-2020 boundaries to 2021 boundaries.</span></span>
 <span id="cb5-38"><a href="#cb5-38" tabindex="-1"></a><span class="co">#&gt; wkr_2021_to_2025_crosswalk       Bundestag Wahlkreis crosswalk: 2021 to 2025 (unchanged / redrawn / new).</span></span>
 <span id="cb5-39"><a href="#cb5-39" tabindex="-1"></a><span class="co">#&gt; ags_1990_to_2023_crosswalk       Municipality crosswalk: 1990 boundaries to 2023 boundaries.</span></span>
 <span id="cb5-40"><a href="#cb5-40" tabindex="-1"></a><span class="co">#&gt; ags_1990_to_2025_crosswalk       Municipality crosswalk: 1990 boundaries to 2025 boundaries.</span></span>
@@ -549,9 +549,9 @@ package:</p>
 <span id="cb5-43"><a href="#cb5-43" tabindex="-1"></a><span class="co">#&gt; crosswalk_ags_2023_to_2025       Municipality crosswalk: AGS 2023 to AGS 2025 (targeted; RDS only).</span></span>
 <span id="cb5-44"><a href="#cb5-44" tabindex="-1"></a><span class="co">#&gt; crosswalk_ags_2023_24_to_2025    Municipality crosswalk: AGS 2023 and 2024 to AGS 2025 (targeted; RDS only).</span></span>
 <span id="cb5-45"><a href="#cb5-45" tabindex="-1"></a><span class="co">#&gt; crosswalk_ags_2024_to_2025       Municipality crosswalk: AGS 2024 to AGS 2025 (targeted; RDS only).</span></span>
-<span id="cb5-46"><a href="#cb5-46" tabindex="-1"></a><span class="co">#&gt; ags_area_pop_emp                 Crosswalk covariates (area, population, employment) for municipalities (1990-2025).</span></span>
-<span id="cb5-47"><a href="#cb5-47" tabindex="-1"></a><span class="co">#&gt; ags_area_pop_emp_2023            Crosswalk covariates (area, population, employment) for municipalities, harmonized to 2023 boundaries.</span></span>
-<span id="cb5-48"><a href="#cb5-48" tabindex="-1"></a><span class="co">#&gt; cty_area_pop_emp                 Crosswalk covariates (area, population, employment) for counties (1990-2025).</span></span></code></pre></div>
+<span id="cb5-46"><a href="#cb5-46" tabindex="-1"></a><span class="co">#&gt; ags_area_pop_emp                 Crosswalk covariates (area, population, employment) for municipalities (1990-2024, 2021 boundaries).</span></span>
+<span id="cb5-47"><a href="#cb5-47" tabindex="-1"></a><span class="co">#&gt; ags_area_pop_emp_2023            Crosswalk covariates (area, population, employment) for municipalities (1990-2023, harmonized to 2023 boundaries).</span></span>
+<span id="cb5-48"><a href="#cb5-48" tabindex="-1"></a><span class="co">#&gt; cty_area_pop_emp                 Crosswalk covariates (area, population, employment) for counties (1990-2024, 2021 boundaries).</span></span></code></pre></div>
 <ol start="2" style="list-style-type: decimal">
 <li>Load a dataset (in this case, the federal elections at the county
 level, harmonized):</li>
@@ -733,9 +733,11 @@ to join against county-level data.</li>
 <p>The <code>gerda</code> package includes county-level socioeconomic
 and demographic covariates from INKAR (Indikatoren und Karten zur Raum-
 und Stadtentwicklung). These covariates can be easily merged with GERDA
-election data to enrich your analyses. INKAR data is available from 1995
-to 2022, so covariates can be matched to federal elections from 1998
-onwards (earlier elections fall outside the INKAR coverage window).</p>
+election data to enrich your analyses. INKAR data (2025 edition) is
+available from 1995 to 2023, so covariates can be matched to federal
+elections from 1998 to 2021 and to state and local elections up to 2023.
+The 1990, 1994 and 2025 federal elections fall outside the INKAR
+coverage window.</p>
 <div id="quick-start" class="section level3">
 <h3>Quick Start</h3>
 <p>The easiest way to add covariates to your election data is using the
@@ -763,7 +765,7 @@ are added where available</li>
 <li>Rejects malformed or numeric identifiers, duplicate reference keys,
 output-column conflicts, and row expansion</li>
 <li>Reports unexpected unmatched keys separately from election years
-outside the 1995-2022 INKAR coverage window</li>
+outside the 1995-2023 INKAR coverage window</li>
 </ul>
 <p>The default <code>unmatched = &quot;warn&quot;</code> retains unexpected
 unmatched rows with missing joined values and reports exact row and unit
@@ -830,8 +832,9 @@ missing data patterns:</p>
 <h3>Data Coverage</h3>
 <ul>
 <li><strong>Counties</strong>: 400 German counties (Kreise)</li>
-<li><strong>Time period</strong>: 1995-2022 (annual data)</li>
-<li><strong>Election coverage</strong>: Elections from 1998 onwards have
+<li><strong>Time period</strong>: 1995-2023 (annual data; the last year
+varies by variable)</li>
+<li><strong>Election coverage</strong>: Elections from 1998 to 2023 have
 covariate data</li>
 </ul>
 <p>Coverage varies by variable: core indicators (demographics, economy,
