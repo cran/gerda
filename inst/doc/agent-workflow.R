@@ -14,7 +14,8 @@ candidates <- subset(
   catalog,
   election_type == "federal" &
     geographic_level == "municipality" &
-    boundary == "2025"
+    boundary == "2025" &
+    !endsWith(data_name, "_raked")
 )
 
 candidates[, c(

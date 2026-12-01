@@ -357,24 +357,31 @@ catalog and require one result before downloading:</p>
 <span id="cb2-4"><a href="#cb2-4" tabindex="-1"></a>  catalog,</span>
 <span id="cb2-5"><a href="#cb2-5" tabindex="-1"></a>  election_type <span class="sc">==</span> <span class="st">&quot;federal&quot;</span> <span class="sc">&amp;</span></span>
 <span id="cb2-6"><a href="#cb2-6" tabindex="-1"></a>    geographic_level <span class="sc">==</span> <span class="st">&quot;municipality&quot;</span> <span class="sc">&amp;</span></span>
-<span id="cb2-7"><a href="#cb2-7" tabindex="-1"></a>    boundary <span class="sc">==</span> <span class="st">&quot;2025&quot;</span></span>
-<span id="cb2-8"><a href="#cb2-8" tabindex="-1"></a>)</span>
-<span id="cb2-9"><a href="#cb2-9" tabindex="-1"></a></span>
-<span id="cb2-10"><a href="#cb2-10" tabindex="-1"></a>candidates[, <span class="fu">c</span>(</span>
-<span id="cb2-11"><a href="#cb2-11" tabindex="-1"></a>  <span class="st">&quot;data_name&quot;</span>, <span class="st">&quot;year_start&quot;</span>, <span class="st">&quot;year_end&quot;</span>, <span class="st">&quot;boundary&quot;</span>, <span class="st">&quot;formats&quot;</span></span>
-<span id="cb2-12"><a href="#cb2-12" tabindex="-1"></a>)]</span>
-<span id="cb2-13"><a href="#cb2-13" tabindex="-1"></a><span class="co">#&gt; # A tibble: 1 × 5</span></span>
-<span id="cb2-14"><a href="#cb2-14" tabindex="-1"></a><span class="co">#&gt;   data_name            year_start year_end boundary formats</span></span>
-<span id="cb2-15"><a href="#cb2-15" tabindex="-1"></a><span class="co">#&gt;   &lt;chr&gt;                     &lt;int&gt;    &lt;int&gt; &lt;chr&gt;    &lt;chr&gt;  </span></span>
-<span id="cb2-16"><a href="#cb2-16" tabindex="-1"></a><span class="co">#&gt; 1 federal_muni_harm_25       1990     2025 2025     csv,rds</span></span>
-<span id="cb2-17"><a href="#cb2-17" tabindex="-1"></a><span class="fu">stopifnot</span>(<span class="fu">nrow</span>(candidates) <span class="sc">==</span> 1L)</span>
-<span id="cb2-18"><a href="#cb2-18" tabindex="-1"></a>data_name <span class="ot">&lt;-</span> candidates<span class="sc">$</span>data_name[[<span class="dv">1</span>]]</span></code></pre></div>
+<span id="cb2-7"><a href="#cb2-7" tabindex="-1"></a>    boundary <span class="sc">==</span> <span class="st">&quot;2025&quot;</span> <span class="sc">&amp;</span></span>
+<span id="cb2-8"><a href="#cb2-8" tabindex="-1"></a>    <span class="sc">!</span><span class="fu">endsWith</span>(data_name, <span class="st">&quot;_raked&quot;</span>)</span>
+<span id="cb2-9"><a href="#cb2-9" tabindex="-1"></a>)</span>
+<span id="cb2-10"><a href="#cb2-10" tabindex="-1"></a></span>
+<span id="cb2-11"><a href="#cb2-11" tabindex="-1"></a>candidates[, <span class="fu">c</span>(</span>
+<span id="cb2-12"><a href="#cb2-12" tabindex="-1"></a>  <span class="st">&quot;data_name&quot;</span>, <span class="st">&quot;year_start&quot;</span>, <span class="st">&quot;year_end&quot;</span>, <span class="st">&quot;boundary&quot;</span>, <span class="st">&quot;formats&quot;</span></span>
+<span id="cb2-13"><a href="#cb2-13" tabindex="-1"></a>)]</span>
+<span id="cb2-14"><a href="#cb2-14" tabindex="-1"></a><span class="co">#&gt; # A tibble: 1 × 5</span></span>
+<span id="cb2-15"><a href="#cb2-15" tabindex="-1"></a><span class="co">#&gt;   data_name            year_start year_end boundary formats</span></span>
+<span id="cb2-16"><a href="#cb2-16" tabindex="-1"></a><span class="co">#&gt;   &lt;chr&gt;                     &lt;int&gt;    &lt;int&gt; &lt;chr&gt;    &lt;chr&gt;  </span></span>
+<span id="cb2-17"><a href="#cb2-17" tabindex="-1"></a><span class="co">#&gt; 1 federal_muni_harm_25       1990     2025 2025     csv,rds</span></span>
+<span id="cb2-18"><a href="#cb2-18" tabindex="-1"></a><span class="fu">stopifnot</span>(<span class="fu">nrow</span>(candidates) <span class="sc">==</span> 1L)</span>
+<span id="cb2-19"><a href="#cb2-19" tabindex="-1"></a>data_name <span class="ot">&lt;-</span> candidates<span class="sc">$</span>data_name[[<span class="dv">1</span>]]</span></code></pre></div>
 <p>The boundary choice is part of the research design.
 <code>*_unharm</code> files use the geography in force at each election;
 <code>*_harm</code> files map observations to a common geography. A
 suffix such as <code>_21</code>, <code>_23</code>, or <code>_25</code>
 identifies the target boundary vintage. An agent should record why that
 vintage matches the analysis.</p>
+<p>Federal municipal files also come in a <code>_raked</code> version,
+which allocates joint mail-in votes differently (see
+<code>NEWS.md</code> for gerda 0.8.3). The filter above excludes them,
+so it selects the default file described in the GERDA data paper. Choose
+the <code>_raked</code> file only when the analysis calls for it, and
+record that choice.</p>
 </div>
 <div id="download-with-errors-enabled-and-save-a-project-snapshot" class="section level2">
 <h2>Download with errors enabled and save a project snapshot</h2>
